@@ -8,6 +8,7 @@ Programs So Far
 
 1. First Program (`01My_first_program.cpp`) – Basic syntax and printing output.
 2. Power of a Number (`02_power_of_number.cpp`) – Calculating the power of a number using functions and loops.
+3. linear_search.cpp
 
 Tools Used
 * Language: C++
